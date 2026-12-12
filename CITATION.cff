@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these binary finite-field multiplier circuits or bilinear tensors, please cite this release."
+title: "Zero-NOT AD=1 Polynomial-Basis Boolean Circuits for GF(2^8)/0x11d (107g, 24A), GF(2^14)/0x402b (314g, 51A), GF(2^15)/0x8003 (327g, 54A), and GF(2^16)/0x1002b (366g)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/gf2m-rs-and-gf14-16-multipliers"

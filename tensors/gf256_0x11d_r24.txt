@@ -1,0 +1,27 @@
+# Explicit (U, V, W) Rank-24 Symmetric Bilinear Tensor for GF(2^8) mod 0x11d
+# Construction: P^1/F_4 interpolation (5 deg-1 + 1 deg-2 places = 5*3 + 1*9 = 24 ANDs, exact mu_2(8)=24)
+# Format: u_k v_k w_k (LSB-first hex masks; a*b = XOR_k (popcount(a&u_k)%2 & popcount(b&v_k)%2) * w_k)
+c1 c1 d1
+30 30 cf
+f1 f1 1e
+bf bf 9e
+10 10 8a
+af af 14
+3d 3d 25
+86 86 76
+bb bb 53
+3b 3b ff
+46 46 20
+7d 7d df
+78 78 83
+e0 e0 3c
+98 98 bf
+b1 b1 c6
+7c 7c 36
+cd cd f0
+9e 9e 12
+b8 b8 50
+26 26 42
+2f 2f 84
+c4 c4 24
+eb eb a0

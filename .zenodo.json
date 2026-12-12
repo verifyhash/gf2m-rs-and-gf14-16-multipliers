@@ -1,0 +1,31 @@
+{
+  "title": "Zero-NOT AD=1 Polynomial-Basis Boolean Circuits for GF(2^8)/0x11d (107g, 24A), GF(2^14)/0x402b (314g, 51A), GF(2^15)/0x8003 (327g, 54A), and GF(2^16)/0x1002b (366g)",
+  "upload_type": "software",
+  "description": "Fifteen verified, zero-NOT, zero-XNOR, zero-dead-gate straight-line Boolean circuits over {AND, XOR} at strict multiplicative depth AD=1 \u2014 paired with three plain-text explicit (U, V, W) minimum-AND bilinear factorizations \u2014 implementing standard polynomial-basis multiplication across four binary extension fields not covered by NIST usnistgov/Circuits (data/slp/gf/) or Swapnil-jain/gf2m-circuits: GF(2^8)/0x11d Reed-Solomon (107g @ GD=11, 108g @ GD=8, 115g @ GD=6, and 24 ANDs / 117g matching exact mu_2(8)=24); GF(2^14)/0x402b BCH (314g @ GD=11 vs 341g Bernstein+naive, 332g @ GD=9, 345g @ GD=8, and 51 ANDs / 328g matching mu_2^sym(14)<=51); GF(2^15)/0x8003 trinomial BCH (327g @ GD=9 vs 340g NIST+naive, 339g @ GD=8, 357g @ GD=7, and 54 ANDs / 371g matching mu_2^sym(15)<=54); and GF(2^16)/0x1002b (366g @ GD=16 vs 409g NIST+naive and 381g Boyar-Find-Peralta 2019 normal tower basis, 382g @ GD=10, and 427g @ GD=8). All circuits are algebraically proven exact across all 2^(2m) input pairs via structural bilinearity and m^2/m^2 standard-basis checks.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "finite fields",
+    "GF(2^m)",
+    "GF(2^8)",
+    "GF(2^14)",
+    "GF(2^15)",
+    "GF(2^16)",
+    "Reed-Solomon",
+    "BCH",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "bilinear complexity",
+    "AND-depth 1",
+    "zero-NOT",
+    "Karatsuba",
+    "Montgomery",
+    "MPC"
+  ],
+  "version": "1.0.0"
+}
